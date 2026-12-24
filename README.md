@@ -12,7 +12,7 @@
 ![FortiGate](https://img.shields.io/badge/-FortiGate-1F2937?style=flat-square&logo=fortinet&logoColor=white)
 ![VyOS](https://img.shields.io/badge/-VyOS-1F2937?style=flat-square)
 ![Ansible](https://img.shields.io/badge/-Ansible-1F2937?style=flat-square&logo=ansible&logoColor=white)
-![Windows Server](https://img.shields.io/badge/-Windows%20Server%202025-1F2937?style=flat-square&logo=windows&logoColor=white)
+![Windows Server](https://img.shields.io/badge/-Windows%20Server%202025-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIzIiB5PSIzIiB3aWR0aD0iMTgiIGhlaWdodD0iOCIgcng9IjEuNSIvPjxyZWN0IHg9IjMiIHk9IjEzIiB3aWR0aD0iMTgiIGhlaWdodD0iOCIgcng9IjEuNSIvPjxwYXRoIGQ9Ik03IDdoMk03IDE3aDIiLz48L3N2Zz4%3D)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1F2937?style=flat-square&logo=wireshark&logoColor=white)
 ![VirtualBox](https://img.shields.io/badge/-VirtualBox-1F2937?style=flat-square&logo=virtualbox&logoColor=white)
 ![VMware Workstation](https://img.shields.io/badge/-VMware%20Workstation%20Pro%2017-1F2937?style=flat-square&logo=vmware&logoColor=white)
