@@ -77,9 +77,7 @@ Network engineer in Johannesburg, South Africa. I build hands-on labs in Cisco C
 
 [![Email](https://img.shields.io/badge/Email-mlungisibuthelezi707%40gmail.com-E5E7EB?style=flat-square&labelColor=1F2937&logo=gmail&logoColor=white)](mailto:mlungisibuthelezi707@gmail.com)
 
-<!-- LinkedIn: remove the arrows on both sides of the line below and put your profile link in the brackets.
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-E5E7EB?style=flat-square&labelColor=1F2937&logo=linkedin&logoColor=white)](PASTE-YOUR-LINKEDIN-URL-HERE)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-E5E7EB?style=flat-square&labelColor=1F2937&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mlungisi-buthelezi)
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:6B7280,100:E5E7EB&height=100&section=footer&text=Johannesburg%2C%20South%20Africa&fontSize=20&fontColor=111827" width="100%" alt="footer banner"/>
 
