@@ -17,12 +17,11 @@
 ![VirtualBox](https://img.shields.io/badge/-VirtualBox-1F2937?style=flat-square&logo=virtualbox&logoColor=white)
 ![VMware Workstation](https://img.shields.io/badge/-VMware%20Workstation%20Pro%2017-1F2937?style=flat-square&logo=vmware&logoColor=white)
 ![Cisco ISE](https://img.shields.io/badge/-Cisco%20ISE-1F2937?style=flat-square&logo=cisco&logoColor=white)
-![Windows 11](https://img.shields.io/badge/-Windows%2011-1F2937?style=flat-square)
-![Asterisk](https://img.shields.io/badge/-Asterisk-1F2937?style=flat-square&logo=asterisk&logoColor=white)
-![VitalPBX](https://img.shields.io/badge/-VitalPBX-1F2937?style=flat-square)
-![FreeRADIUS](https://img.shields.io/badge/-FreeRADIUS-1F2937?style=flat-square)
-![PRTG](https://img.shields.io/badge/-PRTG-1F2937?style=flat-square)
-![phpIPAM](https://img.shields.io/badge/-phpIPAM-1F2937?style=flat-square)
+![Windows 11](https://img.shields.io/badge/-Windows%2011-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSIzIiB5PSI0IiB3aWR0aD0iMTgiIGhlaWdodD0iMTIiIHJ4PSIxLjUiLz48cGF0aCBkPSJNMiAyMGgyMCIvPjwvc3ZnPg%3D%3D)
+![VitalPBX](https://img.shields.io/badge/-VitalPBX-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNNSAzaDRsMiA1LTMgMmMxLjUgMyAzIDQuNTAwIDYgNmwyLTMgNSAydjRjMCAxLTEgMi0yIDJDMTAgMjEgMyAxNCAzIDVjMC0xIDEtMiAyLTJ6Ii8%2BPC9zdmc%2B)
+![FreeRADIUS](https://img.shields.io/badge/-FreeRADIUS-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSI4IiBjeT0iMTIiIHI9IjUiLz48cGF0aCBkPSJNMTMgMTJoOU0xOCAxMnY0TTIxLjUwMCAxMnYzIi8%2BPC9zdmc%2B)
+![PRTG](https://img.shields.io/badge/-PRTG-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMiAxM2g1bDMtOCA0IDE1IDMtN2g1Ii8%2BPC9zdmc%2B)
+![phpIPAM](https://img.shields.io/badge/-phpIPAM-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSI5IiB5PSIyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8%2BPHJlY3QgeD0iMiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cGF0aCBkPSJNMTIgOHY0TTUgMTZ2LTRoMTR2NCIvPjwvc3ZnPg%3D%3D)
 </div>
 
 &nbsp;
