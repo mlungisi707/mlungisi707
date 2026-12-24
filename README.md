@@ -14,7 +14,15 @@
 ![Ansible](https://img.shields.io/badge/-Ansible-1F2937?style=flat-square&logo=ansible&logoColor=white)
 ![Windows Server](https://img.shields.io/badge/-Windows%20Server%202025-1F2937?style=flat-square&logo=windows&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/-Wireshark-1F2937?style=flat-square&logo=wireshark&logoColor=white)
-
+![VirtualBox](https://img.shields.io/badge/-VirtualBox-1F2937?style=flat-square&logo=virtualbox&logoColor=white)
+![VMware Workstation](https://img.shields.io/badge/-VMware%20Workstation%20Pro%2017-1F2937?style=flat-square&logo=vmware&logoColor=white)
+![Cisco ISE](https://img.shields.io/badge/-Cisco%20ISE-1F2937?style=flat-square&logo=cisco&logoColor=white)
+![Windows 11](https://img.shields.io/badge/-Windows%2011-1F2937?style=flat-square)
+![Asterisk](https://img.shields.io/badge/-Asterisk-1F2937?style=flat-square&logo=asterisk&logoColor=white)
+![VitalPBX](https://img.shields.io/badge/-VitalPBX-1F2937?style=flat-square)
+![FreeRADIUS](https://img.shields.io/badge/-FreeRADIUS-1F2937?style=flat-square)
+![PRTG](https://img.shields.io/badge/-PRTG-1F2937?style=flat-square)
+![phpIPAM](https://img.shields.io/badge/-phpIPAM-1F2937?style=flat-square)
 </div>
 
 &nbsp;
