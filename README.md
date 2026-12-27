@@ -22,13 +22,14 @@
 ![FreeRADIUS](https://img.shields.io/badge/-FreeRADIUS-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSI4IiBjeT0iMTIiIHI9IjUiLz48cGF0aCBkPSJNMTMgMTJoOU0xOCAxMnY0TTIxLjUwMCAxMnYzIi8%2BPC9zdmc%2B)
 ![PRTG](https://img.shields.io/badge/-PRTG-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cGF0aCBkPSJNMiAxM2g1bDMtOCA0IDE1IDMtN2g1Ii8%2BPC9zdmc%2B)
 ![phpIPAM](https://img.shields.io/badge/-phpIPAM-1F2937?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48cmVjdCB4PSI5IiB5PSIyIiB3aWR0aD0iNiIgaGVpZ2h0PSI2Ii8%2BPHJlY3QgeD0iMiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cmVjdCB4PSIxNiIgeT0iMTYiIHdpZHRoPSI2IiBoZWlnaHQ9IjYiLz48cGF0aCBkPSJNMTIgOHY0TTUgMTZ2LTRoMTR2NCIvPjwvc3ZnPg%3D%3D)
+
 </div>
 
 &nbsp;
 
 ## ▸ About
 
-![About](https://img.shields.io/badge/01-ABOUT-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=01%20%C2%B7%20ABOUT&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="01 About"/>
 
 Junior network engineer based in Johannesburg, South Africa, open to relocation and remote work. I have designed, built and troubleshot 15 documented networks in simulated environments using Cisco CML, Ping My Network, VirtualBox and VMware Workstation, covering routing and switching, WAN, VPN and firewalls.
 
@@ -36,7 +37,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Key results (simulated environments)
 
-![Key results (simulated environments)](https://img.shields.io/badge/02-KEY%20RESULTS-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=02%20%C2%B7%20KEY%20RESULTS&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="02 Key results"/>
 
 | Focus | Result |
 |---|---|
@@ -49,7 +50,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Technical skills
 
-![Technical skills](https://img.shields.io/badge/03-TECHNICAL%20SKILLS-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=03%20%C2%B7%20TECHNICAL%20SKILLS&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="03 Technical skills"/>
 
 | Area | Technologies |
 |---|---|
@@ -64,7 +65,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Certifications and training
 
-![Certifications and training](https://img.shields.io/badge/04-CERTIFICATIONS%20AND%20TRAINING-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=04%20%C2%B7%20CERTIFICATIONS%20AND%20TRAINING&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="04 Certifications and training"/>
 
 **Fortinet:** FortiGate 7.6 Operator and NSE 1, NSE 2 and NSE 3 Certified in Cybersecurity.
 
@@ -76,7 +77,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Technical portfolio
 
-![Technical portfolio](https://img.shields.io/badge/05-TECHNICAL%20PORTFOLIO-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=05%20%C2%B7%20TECHNICAL%20PORTFOLIO&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="05 Technical portfolio"/>
 
 | Area | Network | What it demonstrates |
 |---|---|---|
@@ -100,7 +101,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Documentation standard
 
-![Documentation standard](https://img.shields.io/badge/06-DOCUMENTATION%20STANDARD-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=06%20%C2%B7%20DOCUMENTATION%20STANDARD&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="06 Documentation standard"/>
 
 | Part | What you will find |
 |---|---|
@@ -113,7 +114,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 ## ▸ Contact
 
-![Contact](https://img.shields.io/badge/07-CONTACT-9CA3AF?style=for-the-badge&labelColor=1F2937)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=60&section=header&text=07%20%C2%B7%20CONTACT&fontSize=24&fontColor=111827&fontAlignY=50" width="100%" alt="07 Contact"/>
 
 <div align="center">
 
