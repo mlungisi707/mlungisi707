@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=210&section=header&text=Mlungisi%20Ike%20Buthelezi&fontSize=48&fontColor=111827&fontAlignY=42&desc=Junior%20Network%20Engineer%20%C2%B7%20NOC%20and%20Network%20Support&descSize=18&descAlignY=66&animation=fadeIn" width="100%" alt="Profile banner"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=900&color=6B7280&center=true&vCenter=true&width=820&lines=Routing%2C+switching+and+WAN%2FVPN;Firewalls%2C+Cisco+ISE+and+AAA;Automation%2C+monitoring%2C+voice+and+Windows+Server;Design%2C+configuration%2C+evidence+and+limitations" alt="Typing animation"/>
+<img src="assets/hero.svg" width="100%" alt="Mlungisi Ike Buthelezi · Junior Network Engineer · NOC and Network Support · Routing, switching and WAN/VPN · Firewalls, Cisco ISE and AAA · Automation, monitoring, voice and Windows Server · Design, configuration, evidence and limitations"/>
 
 <br/>
 
@@ -25,19 +23,20 @@
 
 </div>
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ About
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=01%20%C2%B7%20ABOUT&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="01 About"/>
+## <img src="assets/s01.svg" width="100%" alt="01 · About"/>
 
 Junior network engineer based in Johannesburg, South Africa, open to relocation and remote work. I have designed, built and troubleshot 15 documented networks in simulated environments using Cisco CML, Ping My Network, VirtualBox and VMware Workstation, covering routing and switching, WAN, VPN and firewalls.
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ Key results (simulated environments)
+## <img src="assets/s02.svg" width="100%" alt="02 · Key results (simulated environments)"/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=02%20%C2%B7%20KEY%20RESULTS&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="02 Key results"/>
+<img src="assets/results.svg" width="100%" alt="3 vs 7 pings lost (VRRP vs HSRP), 26 ms BPDU Guard, about 4.4 s failover, only ESP at the ISP"/>
+
+<details>
+<summary><b>Key results (simulated environments)</b></summary>
 
 | Focus | Result |
 |---|---|
@@ -46,11 +45,11 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 | **WAN resilience** | Traffic moved to a backup MPLS tunnel in about 4.4 seconds after the Internet link failed |
 | **Encryption assurance** | ISP ACL counters showed only encrypted ESP traffic crossed the provider |
 
-&nbsp;
+</details>
 
-## ▸ Technical skills
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=03%20%C2%B7%20TECHNICAL%20SKILLS&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="03 Technical skills"/>
+## <img src="assets/s03.svg" width="100%" alt="03 · Technical skills"/>
 
 | Area | Technologies |
 |---|---|
@@ -61,11 +60,9 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 | **Systems and automation** | Windows Server 2025, Active Directory, Group Policy, Ansible, Python, Linux, VyOS |
 | **Monitoring and voice** | PRTG, SNMP, Wireshark, SIP, VitalPBX |
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ Certifications and training
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=04%20%C2%B7%20CERTIFICATIONS%20AND%20TRAINING&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="04 Certifications and training"/>
+## <img src="assets/s04.svg" width="100%" alt="04 · Certifications and training"/>
 
 **Fortinet:** FortiGate 7.6 Operator and NSE 1, NSE 2 and NSE 3 Certified in Cybersecurity.
 
@@ -73,11 +70,9 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 [Verify on Credly](https://www.credly.com/users/mlungisi-ike-buthelezi)
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ Technical portfolio
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=05%20%C2%B7%20TECHNICAL%20PORTFOLIO&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="05 Technical portfolio"/>
+## <img src="assets/s05.svg" width="100%" alt="05 · Technical portfolio"/>
 
 | Area | Network | What it demonstrates |
 |---|---|---|
@@ -97,11 +92,9 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 | Automation and monitoring | [SNMP Monitoring and Alerting](https://github.com/mlungisi707/prtg-vyos-snmp-monitoring) | PRTG SNMPv2c monitoring of two VyOS VMs, email alerts and a link-failure test |
 | Voice | [VoIP Signaling Analysis](https://github.com/mlungisi707/vitalpbx-voip-signaling) | VitalPBX with two SIP extensions, call testing and Wireshark SIP and RTP analysis |
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ Documentation standard
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=06%20%C2%B7%20DOCUMENTATION%20STANDARD&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="06 Documentation standard"/>
+## <img src="assets/s06.svg" width="100%" alt="06 · Documentation standard"/>
 
 | Part | What you will find |
 |---|---|
@@ -110,11 +103,9 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 | **Evidence** | Numbered screenshots of the commands and tests that prove it works |
 | **Limitations** | Test results, a troubleshooting record and what was not tested |
 
-&nbsp;
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## ▸ Contact
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:E5E7EB,100:6B7280&height=30&section=header&text=07%20%C2%B7%20CONTACT&fontSize=14&fontColor=111827&fontAlignY=52" width="100%" alt="07 Contact"/>
+## <img src="assets/s07.svg" width="100%" alt="07 · Contact"/>
 
 <div align="center">
 
@@ -122,6 +113,7 @@ Junior network engineer based in Johannesburg, South Africa, open to relocation 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-E5E7EB?style=flat-square&labelColor=1F2937&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mlungisi-buthelezi)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:6B7280,100:E5E7EB&height=100&section=footer&text=Johannesburg%2C%20South%20Africa%20%C2%B7%20Open%20to%20relocation&fontSize=20&fontColor=111827" width="100%" alt="footer banner"/>
+<img src="assets/footer.svg" width="100%" alt="Johannesburg, South Africa · Open to relocation"/>
 
 </div>
+
